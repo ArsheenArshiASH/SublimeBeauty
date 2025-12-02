@@ -1,0 +1,21 @@
+:root{
+--touch-up-clr :hsl(38, 28%, 79%);  
+--dark-clr: hsl(0, 6%, 20%);
+--nav-font-clr :#e5e5e5;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body{
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 400;
+  overflow-x: hidden;
+  background-color: white;
+}
